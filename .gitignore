@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+allure-results/
+allure-report/
+.pytest_cache/
+.env
+*.egg
+*.mov
+*.png
+.venv/
+venv/
